@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Bank Transfer System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/dashboard" aria-label="Bank Transfer System, home">
+        <span class="brand-mark" aria-hidden="true">BT</span>
+        <span class="brand-name">Bank Transfer System</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+        <a href="#/transfer" data-route="transfer">New Transfer</a>
+        <a href="#/demo" data-route="demo">Concurrency Demo</a>
+        <a href="#/statements" data-route="statements">Statements</a>
+        <a href="#/addcustomer" data-route="addcustomer" hidden>Add customer</a>
+      </nav>
+      <span class="api-status" id="api-status" role="status" aria-live="polite">
+        <span class="dot" aria-hidden="true"></span><span id="api-status-text">Checking API…</span>
+      </span>
+      <span id="identity-status" class="hint"></span>
+      <button id="auth-logout" class="btn" type="button" hidden>Log out</button>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1">
+    <noscript><p class="card">This application needs JavaScript.</p></noscript>
+  </main>
+
+  <div id="toasts" class="toast-stack" aria-live="polite" aria-atomic="false"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
